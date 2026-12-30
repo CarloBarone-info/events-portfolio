@@ -5,6 +5,11 @@ import { events, leadership, natom, cvs } from './content';
 
 describe('event portfolio', () => {
   const page = renderToStaticMarkup(<App />);
+  it('uses the same portrait mark in the header as in the favicon', () => {
+    expect(page).toContain('class="brand-mark"');
+    expect(page).toContain('favicon.svg?v=2');
+    expect(page).toContain('aria-label="Carlo Barone, home"');
+  });
   it('includes the flagship event and preserves the provisional outcome', () => {
     expect(natom.stats).toHaveLength(4);
     expect(page).toContain('NATOM');
