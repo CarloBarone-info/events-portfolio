@@ -1,3 +1,31 @@
 # Carlo Barone — Events portfolio
 
-Independent React portfolio for event planning, project coordination and leadership. The implementation is being added in this repository.
+A separate React and TypeScript portfolio focused on event planning, project coordination, and organizational leadership. Content comes from the events page and event CVs in [website](https://github.com/CarloBarone-info/website). That repository is unchanged.
+
+## Content and visual direction
+
+- NATOM festival as the flagship case study, including the provisional financial outcome and team credit.
+- Concerts, QORK, Kårsdraget's tour and STORK; five ongoing and past leadership roles.
+- Event-specific CVs in English and Swedish, original portrait with attribution, existing public contact links.
+- A warm editorial event-program identity: deep plum, cream, apricot, colored project panels, serif display typography and simple CSS motifs. No fictional event photos.
+- Mobile-responsive, accessible anchor navigation, download links, reduced-motion support, and no backend or tracking.
+
+Edit the event records, leadership roles, contact details, and CV filenames in `src/content.ts`. Main page components are in `src/App.tsx` and styles in `src/styles.css`. The PDFs and portrait live in `public/` so this site does not depend on the original site's assets at runtime. The CVs are copied as published and retain their original portfolio reference; update the PDFs later if desired.
+
+## Development
+
+Requires Node.js 20.19+ or 22.12+ (LTS recommended).
+
+```sh
+npm ci
+npm run dev
+npm run test
+npm run build
+npm run preview
+```
+
+## Deployment
+
+The production output is `dist/`. Vite uses a relative base so it works at the root of a domain or under the GitHub Pages project path. For GitHub Pages, set **Settings → Pages → Build and deployment → Source → GitHub Actions**. Then run the **Portfolio CI and deploy** workflow manually, which tests/builds before publishing. Subsequent deployments can be triggered manually from Actions. The intended URL is https://carlobarone-info.github.io/events-portfolio/ (once Pages is enabled). No custom domain is configured.
+
+The original frontend/UX site remains independent.
