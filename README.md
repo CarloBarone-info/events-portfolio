@@ -35,6 +35,6 @@ npm run preview
 
 ## Deployment
 
-The production output is `dist/`. Vite uses a relative base so it works at the root of a domain or under the GitHub Pages project path. For GitHub Pages, set **Settings → Pages → Build and deployment → Source → GitHub Actions**. Then run the **Portfolio CI and deploy** workflow manually, which tests/builds before publishing. Subsequent deployments can be triggered manually from Actions. The intended URL is https://carlobarone-info.github.io/events-portfolio/ (once Pages is enabled). No custom domain is configured.
+The production output is `dist/`. Vite uses a relative base so it works at the root of a domain or under the GitHub Pages project path. For GitHub Pages, set **Settings → Pages → Build and deployment → Source → GitHub Actions**. New commits and merged pull requests on `main` automatically test, build and publish through the **Portfolio CI and deploy** workflow. Pull requests validate the application without publishing. To redeploy manually, run the same workflow on `main` from the Actions tab. The intended URL is https://carlobarone-info.github.io/events-portfolio/ (once Pages is enabled). No custom domain is configured.
 
 The original frontend/UX site remains independent.
