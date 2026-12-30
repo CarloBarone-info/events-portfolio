@@ -12,6 +12,15 @@ A separate React and TypeScript portfolio focused on event planning, project coo
 
 Edit the event records, leadership roles, contact details, and CV filenames in `src/content.ts`. Main page components are in `src/App.tsx` and styles in `src/styles.css`. The PDFs and portrait live in `public/` so this site does not depend on the original site's assets at runtime. The CVs are copied as published and retain their original portfolio reference; update the PDFs later if desired.
 
+## Visual identity
+
+The circular illustrated portrait is the shared Carlo Barone brand mark, used as the browser favicon and visible in the site header. The silhouette is identical to the design and engineering portfolio; only the colours change.
+
+- **Events & coordination:** deep plum (`#24202C`) on apricot (`#F3A681`), drawn from this site's ink and accent tokens. The warm contrast is intended to feel welcoming and editorial, in keeping with the cultural event-program identity.
+- **Design & engineering:** the same portrait uses deep blue on golden yellow.
+
+Use `public/favicon.svg` as the single source for both appearances. The broader cream, plum and event-panel palette remains unchanged.
+
 ## Development
 
 Requires Node.js 20.19+ or 22.12+ (LTS recommended).

@@ -17,7 +17,7 @@ function Header() {
     <header className="site-header" id="top">
       <div className="wrap header-inner">
         <a className="brand" href="#top" aria-label="Carlo Barone, home">
-          <span className="brand-mark" aria-hidden="true">C<span>·</span></span>
+          <img className="brand-mark" src={base + 'favicon.svg?v=2'} alt="" width="44" height="44" />
           <span>Carlo Barone<small>EVENT & PROJECT COORDINATION</small></span>
         </a>
         <nav aria-label="Main navigation">
