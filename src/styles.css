@@ -211,3 +211,74 @@ section h2:not(.feature-heading h2) { font-size: clamp(2.6rem, 4.8vw, 4.8rem); m
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition: none !important; }
 }
+
+/* Additional detail stays behind native disclosures to keep the portfolio scannable. */
+.natom-context {
+  margin-top: 32px;
+  border-top: 1px solid #6c6570;
+  border-bottom: 1px solid #6c6570;
+}
+.natom-context summary, .role-history summary {
+  cursor: pointer;
+  font-size: .95rem;
+  font-weight: 720;
+  line-height: 1.5;
+  padding: 18px 4px;
+  min-height: 44px;
+}
+.natom-context summary { color: var(--orange); }
+.natom-context summary:focus-visible { outline: 3px solid var(--orange); outline-offset: 4px; }
+.role-history summary:focus-visible { outline: 3px solid #a34a24; outline-offset: 4px; }
+.natom-context-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 48px;
+  padding: 6px 0 24px;
+}
+.natom-context-grid h3 { font-size: 1.13rem; margin-bottom: 12px; }
+.committee-list > div, .orchestra-list > li {
+  border-top: 1px solid #6c6570;
+  padding-block: 10px;
+}
+.committee-list dt, .orchestra-list strong { font-size: .88rem; font-weight: 720; }
+.committee-list dd, .orchestra-list span { display: block; color: #d7d1d6; font-size: .82rem; line-height: 1.5; margin-top: 3px; }
+.orchestra-list { padding: 0; margin: 0; list-style: none; }
+.event-detail-list { padding-left: 18px; margin: 16px 0 0; font-size: .86rem; line-height: 1.55; }
+.event-detail-list li + li { margin-top: 8px; }
+.role-history {
+  grid-column: 1 / -1;
+  border-block: 1px solid #b9b1a7;
+}
+.role-history-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px 44px;
+  padding: 6px 0 30px;
+}
+.history-group { min-width: 0; }
+.history-group h3 { font-size: 1.08rem; line-height: 1.35; }
+.history-group > p { font-size: .82rem; color: var(--muted); margin: 5px 0 13px; }
+.history-group dl > div {
+  padding: 10px 0;
+  border-top: 1px solid #b9b1a7;
+  display: grid;
+  grid-template-columns: minmax(83px, 1fr) minmax(0, 2.5fr);
+  gap: 10px 14px;
+}
+.history-group dt { font-weight: 760; font-size: .77rem; }
+.history-group dd { font-size: .85rem; line-height: 1.5; overflow-wrap: anywhere; }
+.booking-partners { margin: 14px 0 20px; }
+.booking-partners h3 { font-size: 1rem; color: var(--ink); margin-bottom: 8px; }
+.booking-partners ul {
+  padding: 0;
+  margin: 0;
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+.booking-partners li { border: 1px solid var(--line); padding: 6px 10px; font-size: .8rem; line-height: 1.4; }
+@media (max-width: 720px) {
+  .natom-context-grid, .role-history-grid { grid-template-columns: 1fr; gap: 24px; }
+  .natom-context summary, .role-history summary { padding-block: 14px; }
+}

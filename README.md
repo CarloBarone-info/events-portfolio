@@ -4,8 +4,8 @@ A separate React and TypeScript portfolio focused on event planning, project coo
 
 ## Content and visual direction
 
-- NATOM festival as the flagship case study, including the provisional financial outcome and team credit.
-- Concerts, QORK, Kårsdraget's tour and STORK; five ongoing and past leadership roles.
+- NATOM festival as the flagship case study, including the reported financial outcome, committee roles and six participating orchestras.
+- Concerts, QORK, Kårsdraget's tour and STORK; selected leadership roles plus an expandable association timeline and examples of external booking coordination.
 - Event-specific CVs in English and Swedish, original portrait with attribution, existing public contact links.
 - A warm editorial event-program identity: deep plum, cream, apricot, colored project panels, serif display typography and simple CSS motifs. No fictional event photos.
 - Mobile-responsive, accessible anchor navigation, download links, reduced-motion support, and no backend or tracking.
